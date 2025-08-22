@@ -7,7 +7,7 @@
 
 - 🌱 I’m currently learning **Digital Maketing Course**
 
-- 💬 Ask me about **HTML,CSS,JS,Python**
+- 💬 Ask me about **HTML,CSS,Java,C,C++,JS,Python,SQL**
 
 - 📫 How to reach me **shaikhrohan735@gmail.com**
 
